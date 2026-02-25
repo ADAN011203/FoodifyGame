@@ -1,0 +1,14 @@
+# Esta línea ignora toda la carpeta Library y sus subcarpetas
+Library/
+
+# Otras carpetas temporales
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# Archivos de proyecto
+*.csproj
+*.sln
